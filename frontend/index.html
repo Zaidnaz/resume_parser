@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gemini Resume Parser</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Gemini Resume Parser ✨</h1>
+            <p>Upload a resume (PDF) to extract key information instantly.</p>
+        </header>
+
+        <main>
+            <div class="upload-card">
+                <form id="resume-form">
+                    <div class="file-drop-area">
+                        <span class="fake-btn">Choose file</span>
+                        <span class="file-msg">or drag and drop a PDF here</span>
+                        <input class="file-input" type="file" id="resume-file" accept=".pdf" required>
+                    </div>
+                    <button type="submit" id="parse-button">Parse Resume</button>
+                </form>
+            </div>
+
+            <div id="results-container" class="hidden">
+                <div id="loader" class="loader hidden"></div>
+                <div id="error-message" class="error-message hidden"></div>
+                <div id="parsed-results">
+                    </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
